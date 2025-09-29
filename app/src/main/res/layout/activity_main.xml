@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#E1F5FE"
+    tools:context=".MainActivity">
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="200dp">
+
+        <ImageView
+            android:id="@+id/mannequin_top_body"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:contentDescription="Верхняя часть манекена"
+            app:srcCompat="@drawable/boshka" />
+
+        <ImageView
+            android:id="@+id/mannequin_top_clothes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="190dp"
+            android:scaleType="fitXY"
+            android:scaleX="0.5"
+            android:scaleY="18"
+            android:pivotX="50%"
+            android:pivotY="30%" />
+    </FrameLayout>
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="325dp">
+
+        <ImageView
+            android:id="@+id/mannequin_bottom_body"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:contentDescription="Нижняя часть манекена"
+            app:srcCompat="@drawable/legs" />
+
+        <ImageView
+            android:id="@+id/mannequin_bottom_clothes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="24dp">
+
+        <ImageView
+            android:id="@+id/tshirt_selector"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:contentDescription="Выбор футболки"
+            app:srcCompat="@drawable/tshirt" />
+
+        <ImageView
+            android:id="@+id/pants_selector"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:contentDescription="Выбор штанов"
+            app:srcCompat="@drawable/pants" />
+
+        <ImageView
+            android:id="@+id/dress_selector"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:contentDescription="Выбор платья"
+            app:srcCompat="@drawable/dress" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/full_mannequin"
+        android:layout_width="wrap_content"
+        android:layout_height="535dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:id="@+id/mannequin_full_body"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:contentDescription="Все тело манекена"
+            app:srcCompat="@drawable/full" />
+
+        <ImageView
+            android:id="@+id/mannequin_full_clothes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="190dp"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter" />
+    </FrameLayout>
+
+</LinearLayout>
